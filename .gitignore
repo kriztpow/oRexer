@@ -1,0 +1,7 @@
+tools/apktool.jar
+tools/aapt2
+logs/
+*.keystore
+compiled_apks/
+decompiled_apks/
+*.zip
